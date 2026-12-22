@@ -1,5 +1,5 @@
 ---
-date: "2026-10-24 09:00:00"
+date: 2026-10-24 09:00:00
 layout: "post"
 title: "The Somanys: The Gun Shop and Oil Mill Behind Hindware and Cera"
 subtitle: "How a Marwari trading family from Chirawa built three competing brands in India's ceramics and sanitaryware industry."
