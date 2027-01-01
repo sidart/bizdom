@@ -13871,5 +13871,26 @@
         "bytes": 145590
       }
     ]
+  },
+  "/assets/img/uploads/when-the-west-wore-the-nehru-jacket.jpg": {
+    "width": 1600,
+    "height": 900,
+    "variants": [
+      {
+        "src": "/assets/img/responsive/when-the-west-wore-the-nehru-jacket-f6d1765a7e-480.webp",
+        "width": 480,
+        "bytes": 15984
+      },
+      {
+        "src": "/assets/img/responsive/when-the-west-wore-the-nehru-jacket-f6d1765a7e-960.webp",
+        "width": 960,
+        "bytes": 51618
+      },
+      {
+        "src": "/assets/img/responsive/when-the-west-wore-the-nehru-jacket-f6d1765a7e-1600.webp",
+        "width": 1600,
+        "bytes": 128928
+      }
+    ]
   }
 }
